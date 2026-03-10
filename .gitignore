@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/config/credentials.yml.enc
+backend/config/master.key
+
+# Rails
+backend/log/
+backend/tmp/
+backend/storage/
+backend/*.pid
+
+# OS
+.DS_Store
+Thumbs.db
